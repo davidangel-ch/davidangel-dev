@@ -4,15 +4,15 @@ const work = [
     tag: 'Open source',
     href: 'https://github.com/davidangel-ch/angelstack',
     body:
-      'Guardrails that stop AI-written code from shipping production bugs. Four guards — timezone safety, money math, tenant isolation, migration safety — each written from a failure that actually reached production. Ships as Claude Code skills plus a /guard pre-ship sweep.',
-    stack: 'Claude Code · Bash · PowerShell · GitHub Actions',
+      'Guardrails that stop AI-written code from shipping production bugs. Four guards — timezone safety, money math, tenant isolation, migration safety — each written from a failure that actually reached production, not from a style guide. Installs as Claude Code skills with a /guard pre-ship sweep.',
+    stack: 'Claude Code · Bash · PowerShell · GitHub Actions · MIT',
   },
   {
     title: 'Accountability optimization platform',
     tag: 'Case study',
     href: null,
     body:
-      'Texas rates schools A–F, and districts buy tutoring to move that rating. Sales spent two days hand-building each proposal. I took the model from a spreadsheet prototype to a production platform and iterated the optimization algorithm until it hit the same target for 49% less budget. Proposal prep went from two days to two hours.',
+      'Texas rates every school A–F, and districts buy tutoring to move that grade. Sales was hand-building each proposal over two days. I took the model from spreadsheet prototype to production platform and rewrote the optimization until it reached the same target grade on 49% less budget — which is what made the proposals win. Prep time went from two days to two hours.',
     stack: 'React · Node.js · PostgreSQL',
   },
   {
@@ -20,7 +20,7 @@ const work = [
     tag: 'Current',
     href: null,
     body:
-      'Leading a team of five building the system that delivers on those contracts: tutor matching across availability, language and grade level; session lifecycle with cascade rescheduling; attendance-driven billing; and live operational monitoring across 51 schools.',
+      'Leading five engineers on the system that delivers those contracts: tutor matching across availability, language and grade level; session lifecycle with cascade rescheduling; attendance-driven billing; and the monitoring that catches a missed session before the school does. 51 schools, 900+ tutors, 2,700+ students.',
     stack: 'Next.js · NestJS · PostgreSQL · AWS',
   },
 ]
@@ -35,12 +35,12 @@ export default function Home() {
       </p>
 
       <p className="sub">
-        Product engineer — I own features end to end: the spec, the design, the schema, the code,
-        and the part where it stays correct once real money runs through it.
+        Full-stack product engineer. I take systems from spreadsheet prototype to production — and
+        I&rsquo;m the one who gets called when the numbers stop reconciling.
       </p>
 
       <ul className="meta">
-        <li>Lima, Peru — UTC-5, same hours as US Central</li>
+        <li>Lima, Peru — UTC-5, same working day as US Central</li>
         <li>
           <a href="https://github.com/davidangel-ch">GitHub</a>
         </li>
@@ -66,24 +66,23 @@ export default function Home() {
       <section className="prose">
         <h2>How I work</h2>
         <p>
-          I started on the product side and moved into engineering, which means I tend to argue
-          about the requirement before I argue about the implementation. Most of the expensive bugs
-          I have shipped were not typos — they were a correct implementation of a thing nobody had
-          thought through.
+          I started in product and moved into engineering, which means I argue about the requirement
+          before I argue about the implementation. Most of the expensive bugs I have shipped were
+          not typos — they were a faithful implementation of something nobody had thought through.
         </p>
         <p>
-          I write production code with AI agents every day. The interesting part is not the
-          generation, it is the verification: <strong>specs the agent can be held to</strong>,
-          adversarial review passes, and CI guards that turn a fixed bug into a rule the codebase
-          enforces by itself. That is what angelstack is.
+          I write production code with AI agents every day. The hard part is not generation, it is{' '}
+          <strong>verification</strong> — specs an agent can be held to, adversarial review passes,
+          and CI guards that turn a fixed bug into a rule the codebase enforces on its own.
+          angelstack is that discipline, extracted and made installable.
         </p>
       </section>
 
       <section className="prose">
         <h2>Get in touch</h2>
         <p>
-          Best reached at{' '}
-          <a href="mailto:davidchcc1118@gmail.com">davidchcc1118@gmail.com</a>.
+          <a href="mailto:davidchcc1118@gmail.com">davidchcc1118@gmail.com</a> — I read everything
+          and reply to anything specific.
         </p>
       </section>
 
