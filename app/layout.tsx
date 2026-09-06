@@ -5,23 +5,23 @@ const SITE = 'https://davidangel.dev'
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),
-  title: 'David Angel — AI Product Engineer',
+  title: 'David Angel — Product Engineer, Design & AI',
   description:
-    'Product engineer in Lima building AI-powered operations software for US school districts. Full-stack: Next.js, NestJS, PostgreSQL.',
+    'Product engineer in Lima connecting user discovery, interface design, and hands-on engineering. Explore my work in education, optimization, and AI-assisted development.',
   alternates: { canonical: '/' },
   openGraph: {
-    title: 'David Angel — AI Product Engineer',
+    title: 'David Angel — Product Engineer, Design & AI',
     description:
-      'Product engineer in Lima building AI-powered operations software for US school districts.',
+      'User discovery, thoughtful interfaces, and hands-on engineering. Product work by David Angel.',
     url: SITE,
     siteName: 'David Angel',
     type: 'website',
   },
   twitter: {
-    card: 'summary_large_image',
-    title: 'David Angel — AI Product Engineer',
+    card: 'summary',
+    title: 'David Angel — Product Engineer, Design & AI',
     description:
-      'Product engineer in Lima building AI-powered operations software for US school districts.',
+      'User discovery, thoughtful interfaces, and hands-on engineering. Product work by David Angel.',
   },
 }
 
@@ -33,7 +33,7 @@ const personSchema = {
   name: 'David Angel Chuquichanca',
   alternateName: 'David Angel',
   url: SITE,
-  jobTitle: 'AI Product Engineer',
+  jobTitle: 'Product Engineer',
   email: 'mailto:davidchcc1118@gmail.com',
   address: {
     '@type': 'PostalAddress',
@@ -46,7 +46,9 @@ const personSchema = {
   },
   knowsAbout: [
     'AI product engineering',
-    'Large language model applications',
+    'AI-assisted software development',
+    'User experience design',
+    'Operations research',
     'Full-stack web development',
     'PostgreSQL',
     'Multi-tenant SaaS architecture',
@@ -64,6 +66,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en">
       <body>
+        <a className="skip-link" href="#main-content">Skip to content</a>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(personSchema) }}
